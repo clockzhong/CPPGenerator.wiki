@@ -1,4 +1,5 @@
 Welcome to the CPPGenerator wiki!
+
 The motivations to create this tool is explained as following:
 
 During my developing in a C++ project, I always need do the following work when creating a new class:
