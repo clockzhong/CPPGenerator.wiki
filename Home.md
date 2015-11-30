@@ -16,7 +16,13 @@ During my developing in a C++ project, I always need do the following work when 
 
 6. Change the LOG building switch flag for this class in the inc.cfg
 
-Without doing any other real feature development work, I need do all the above tasks, without any mistakes. But all the above tasks only rely on one variable: the name of the class which I created. So I decided to develop this tool to help me do the above tedious tasks. Finally, it's done. Now I could just call "genClass.py MyClass" to generate a new class which name is: MyClass. And because I also need to share this tool on the internet, make it useful for others, then I also need to implement the project initializing script: initCPPProject.py. This initCPPProject.py is not very useful for me, but it's useful for a new user to set up a new project source tree framework. 
+Without doing any other real feature development work, I need do all the above tasks without any mistakes. 
+
+But all the above tasks only rely on one variable: the name of the class which I created. So I decided to develop this tool to help me do the above tedious tasks. Finally, it's done. 
+
+Now I could just call "genClass.py MyClass" to generate a new class which name is: MyClass. And then all framework codes are done, even the UAT test codes. I could delve into the real feature implementation in the MyClass at once.
+
+And because I also need to share this tool here, make it useful for others, then I also need to implement the project initializing script: initCPPProject.py. This initCPPProject.py is not very useful for me, but it's useful for a new user to set up a new project source tree framework. 
 
 Enjoy it! 
 
