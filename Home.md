@@ -1,7 +1,7 @@
 Welcome to the CPPGenerator wiki!
 The motivations to create this tool is explained as following:
 
-When I developing in my C++ project, I always need do the following work when creating a new class:
+During my developing in a C++ project, I always need do the following work when creating a new class:
 
 1. Create a new class source code file, e.g. MyClass.cpp in the ./src directory;
 
